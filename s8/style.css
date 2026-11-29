@@ -343,7 +343,7 @@ textarea:user-valid
     display: flex;
     align-items: center;
     gap: 1.5rem;
-    flex-warp: warp;
+    flex-warp: wrap;
 }
 .rw_radio label
 {
