@@ -67,7 +67,7 @@
                                 <h2>Fill in the form and contact us</h2>
                             
                             <div class="fm_part">    
-                                <label for="fname"> First name:</label><br>
+                                <label for="fname"> Name: (2 - 80 characters required) </label><br>
                                 <input type="text" id="fname" name="firstname" placeholder="Write your first name" required, minlength="2", maxlength="80"> <br>
                             </div>
                             <div class="fm_part">
@@ -79,7 +79,9 @@
                                 <p> Enter 7–15 digits, optionally starting with +.Do not use spaces or hyphens. Example: +358401234567.</p>
                                 <input type="tel" id="y_phone" name="cu_phone_no" autocomplete="tel"pattern="[+]?[0-9]{7,15}" aria-describedby="help" placeholder="+358401234567" required><br>
                                 <!--<small id="p_order=" class="p_hint"> Plus(+) accepted, 7 - 15 characters, no spaces, no hyphens" </small> --> 
-                         <div class="fm_part">
+                         
+                         <br>
+                        <div class="fm_part">
                             <label for="subject">Subject</label><br>
                                 <select class="subject" name="c_subject" required> 
                                     <option value="">Choose a subject</option>
@@ -88,13 +90,16 @@
                                     <option value="other">Other</option>
                                 </select>
                          </div>
-                            <div class="c_radio">
+                            <div fm_part>
                                 <strong>How do we contact you:</strong><br>
-                                        <input type="radio" id="email" name="cu_contact" value="Email" required>
+                                 <div class="rw_radio">
+                                    <input type="radio" id="email" name="cu_contact" value="Email" required>
                                     <label for="email">Email</label><br>
-                                        <input type="radio" id="phone" name="cu_contact" value="Phone" required>
-                                    <label for="phone">Phone</label><br> 
-                                    <!--<input type="radio" id="email" autocomplete="email" name="cu_contact" value="Email" required>
+                                 </div>
+                                 <div class="rw_radio">
+                                  <input type="radio" id="phone" name="cu_contact" value="Phone" required>
+                                   <label for="phone">Phone</label><br> <br>
+                                  </div>  <!--<input type="radio" id="email" autocomplete="email" name="cu_contact" value="Email" required>
                                     <label for="email">Email</label><br>-->
                         </div>
       
