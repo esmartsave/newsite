@@ -345,7 +345,7 @@ textarea:user-valid
     gap: 1.5rem;
     flex-warp: warp;
 }
-.w_radio label
+.rw_radio label
 {
     margin-right: 1rem;
 }
