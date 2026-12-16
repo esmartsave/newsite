@@ -461,6 +461,7 @@ footer div a:hover {
   }
 }
 
+
 @media (max-width: 600px) {
   nav {
     flex-wrap: wrap;
