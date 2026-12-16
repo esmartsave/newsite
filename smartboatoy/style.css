@@ -1,0 +1,475 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: Arial, Helvetica, sans-serif;
+  background-image: url('meriphoto.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+nav {
+  background: rgba(11, 34, 64, 0.75);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 32px;
+  position: relative;
+}
+
+nav .logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+nav .logo img {
+  height: 32px;
+  width: 32px;
+}
+
+nav .logo span {
+  color: white;
+  font-size: 1.2rem;
+  font-weight: bold;
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+  gap: 24px;
+}
+
+nav ul li a {
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 0.95rem;
+}
+
+nav ul li a:hover {
+  color: #d9a441;
+}
+
+.nav-toggle {
+  display: none;
+  background: none;
+  border: none;
+  color: #ffffff;
+  font-size: 1.6rem;
+  cursor: pointer;
+}
+
+/* ---- Hero (homepage) ---- */
+.hero {
+  height: 70vh;
+  background-image: url('hero-background-placeholder.jpg');
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: #ffffff;
+}
+
+.hero-overlay {
+  background: rgba(0, 0, 0, 0.35);
+  padding: 40px;
+  border-radius: 12px;
+  color: #ffffff;
+  text-align: center;
+}
+
+.hero h1 {
+  font-size: 2.5rem;
+  margin-bottom: 12px;
+}
+
+.hero p {
+  font-size: 1.1rem;
+  max-width: 500px;
+}
+
+/* ---- Breadcrumb (shared: boat1.html, inquiry.html) ---- */
+.breadcrumb {
+  font-size: 0.9rem;
+  color: rgba(255, 255, 255, 0.9);
+  margin-bottom: 20px;
+}
+
+.breadcrumb a {
+  color: #ffffff;
+  font-weight: bold;
+  text-decoration: underline;
+}
+
+/* ---- Shared button (boat1.html, inquiry.html, index.html) ---- */
+.btn-primary {
+  display: inline-block;
+  background: #d9a441;
+  color: #0b2240;
+  font-weight: bold;
+  padding: 13px 26px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  font-size: 0.95rem;
+  text-decoration: none;
+}
+
+.btn-secondary {
+  display: inline-block;
+  color: #0b2240;
+  font-weight: bold;
+  padding: 13px 10px;
+  text-decoration: none;
+}
+
+/* ---- Home page (index.html) ---- */
+.home-page {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 48px 32px;
+}
+
+.intro-section {
+  background: rgba(255, 255, 255, 0.9);
+  border-radius: 16px;
+  padding: 32px;
+  margin-bottom: 48px;
+  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.15);
+}
+
+.intro-section h2 {
+  color: #0b2240;
+  margin-bottom: 12px;
+}
+
+.intro-section p {
+  color: #333;
+}
+
+.boats-section h2 {
+  color: #ffffff;
+  margin-bottom: 8px;
+  text-align: center;
+}
+
+.boats-intro {
+  color: rgba(255, 255, 255, 0.85);
+  text-align: center;
+  margin-bottom: 28px;
+}
+
+.boat-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  margin-bottom: 56px;
+}
+
+.boat-card {
+  display: block;
+  background: rgba(255, 255, 255, 0.95);
+  border-radius: 14px;
+  overflow: hidden;
+  text-decoration: none;
+  color: inherit;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.18);
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+a.boat-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 14px 34px rgba(0, 0, 0, 0.25);
+}
+
+.boat-card-img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  display: block;
+}
+
+.boat-card-body {
+  padding: 16px 18px;
+}
+
+.boat-card-body h3 {
+  color: #0b2240;
+  font-size: 1.05rem;
+  margin-bottom: 6px;
+}
+
+.boat-card-price {
+  color: #0b2240;
+  font-weight: bold;
+  font-size: 1.1rem;
+}
+
+.cta-section {
+  text-align: center;
+  background: rgba(255, 255, 255, 0.9);
+  border-radius: 16px;
+  padding: 40px;
+}
+
+.cta-section h2 {
+  color: #0b2240;
+  margin-bottom: 8px;
+}
+
+.cta-section p {
+  color: #5a6577;
+  margin-bottom: 20px;
+}
+
+/* ---- Boat detail page (boat1.html) ---- */
+.boat-page {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 24px 32px 60px;
+}
+
+.boat-detail {
+  display: flex;
+  gap: 40px;
+  flex-wrap: wrap;
+  background: rgba(255, 255, 255, 0.92);
+  border-radius: 16px;
+  padding: 36px;
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.2);
+}
+
+.boat-detail-media {
+  flex: 1 1 420px;
+}
+
+.boat-detail-info {
+  flex: 1 1 420px;
+}
+
+.boat-detail-img {
+  width: 100%;
+  border-radius: 12px;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  margin-bottom: 12px;
+  display: block;
+}
+
+.boat-detail-thumbs {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+}
+
+.boat-detail-thumbs img {
+  width: 100%;
+  min-width: 0;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  border-radius: 8px;
+  display: block;
+}
+
+.boat-detail-info h1 {
+  color: #0b2240;
+  margin-bottom: 6px;
+}
+
+.boat-detail-info h2 {
+  color: #0b2240;
+  font-size: 1.15rem;
+  margin: 20px 0 10px;
+}
+
+.boat-model {
+  color: #5a6577;
+  margin-bottom: 4px;
+}
+
+.boat-price {
+  font-size: 1.8rem;
+  font-weight: bold;
+  color: #0b2240;
+  margin-bottom: 18px;
+}
+
+.boat-price span {
+  font-size: 0.9rem;
+  font-weight: normal;
+  color: #5a6577;
+}
+
+.boat-description {
+  color: #333;
+  margin-bottom: 24px;
+}
+
+.spec-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 28px;
+}
+
+.spec-table tr {
+  border-bottom: 1px solid #e2e5ea;
+}
+
+.spec-table td {
+  padding: 10px 4px;
+  font-size: 0.95rem;
+}
+
+.spec-table td:first-child {
+  color: #5a6577;
+  width: 50%;
+}
+
+.spec-table td:last-child {
+  font-weight: bold;
+  color: #0b2240;
+}
+
+.boat-actions {
+  display: flex;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+/* ---- Inquiry page (inquiry.html) ---- */
+.inquiry-page {
+  max-width: 700px;
+  margin: 0 auto;
+  padding: 24px 32px 60px;
+}
+
+.inquiry-section {
+  background: rgba(255, 255, 255, 0.92);
+  border-radius: 16px;
+  padding: 40px;
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.2);
+}
+
+.inquiry-section h1 {
+  color: #0b2240;
+  margin-bottom: 10px;
+}
+
+.inquiry-intro {
+  color: #5a6577;
+  margin-bottom: 24px;
+}
+
+.field {
+  margin-bottom: 18px;
+}
+
+.field label {
+  display: block;
+  font-size: 0.9rem;
+  font-weight: bold;
+  color: #0b2240;
+  margin-bottom: 6px;
+}
+
+.field .req {
+  color: #c0392b;
+}
+
+.field input,
+.field select,
+.field textarea {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1.5px solid #e2e5ea;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  font-family: inherit;
+}
+
+.field input:focus,
+.field select:focus,
+.field textarea:focus {
+  outline: none;
+  border-color: #d9a441;
+}
+
+.form-msg {
+  display: none;
+  padding: 12px 16px;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  margin-bottom: 18px;
+}
+
+.form-msg.success {
+  background: rgba(34, 170, 110, 0.12);
+  color: #1b8457;
+  border: 1px solid rgba(34, 170, 110, 0.3);
+}
+
+/* ---- Footer ---- */
+footer {
+  background: #0b2240;
+  color: rgba(255, 255, 255, 0.8);
+  padding: 32px;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+footer div h4 {
+  color: #ffffff;
+  font-size: 0.95rem;
+  margin-bottom: 10px;
+}
+
+footer div a,
+footer div span {
+  display: block;
+  color: rgba(255, 255, 255, 0.8);
+  font-size: 0.85rem;
+  text-decoration: none;
+  margin-bottom: 6px;
+}
+
+footer div a:hover {
+  color: #d9a441;
+}
+
+.footer-bottom {
+  text-align: center;
+  padding: 16px;
+  background: #081a30;
+  color: rgba(255, 255, 255, 0.6);
+  font-size: 0.8rem;
+}
+
+/* ---- Responsive ---- */
+@media (max-width: 800px) {
+  .boat-detail {
+    flex-direction: column;
+  }
+  .boat-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  nav {
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+  .inquiry-section {
+    padding: 24px;
+  }
+  .hero h1 {
+    font-size: 1.8rem;
+  }
+}

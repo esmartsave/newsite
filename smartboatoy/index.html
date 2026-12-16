@@ -2,36 +2,95 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>Smart Boat Oy | Best boats</title>
-    <meta name="Best boat build for all weather, economical, fit for all.">
-    <link rel="icon" type="logo.png" sizes="30x32">
-    <link rel="stylesheet" href="styles.css">
+    <title>Smart Boats Oy | Best Boats</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Smart Boats Oy — boats built for all weather, economical, and fit for everyone. Browse our fleet and request a quote.">
+    <link rel="icon" type="image/png" href="images/logo.png" sizes="32x32">
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    
-    
+
+<nav>
+  <div class="logo">
+    <img src="images/logo.png" alt="Smart Boats Oy">
+    <span>Smart Boats Oy</span>
+  </div>
+  <button class="nav-toggle" aria-label="Toggle navigation" onclick="document.querySelector('nav ul').classList.toggle('open')">&#9776;</button>
+  <ul>
+    <li><a href="index.html">Home</a></li>
+    <li><a href="boat1.html">Our Boats</a></li>
+    <li><a href="inquiry.html">Request for Quote</a></li>
+    <li><a href="contact.html">Contact Us</a></li>
+  </ul>
+</nav>
 
 
+<main class="home-page">
 
+  <section class="intro-section">
+    <h2>About Smart Boats Oy</h2>
+    <p>Smart Boats Oy is a Finnish boatbuilder founded on one goal: build boats that are reliable in any weather, economical to run, and genuinely enjoyable on the water. Every boat we sell is designed, built, and supported by our own team.</p>
+  </section>
 
+  <section class="boats-section">
+    <h2>Our Boats</h2>
+    <p class="boats-intro">A sample of our current fleet — view full specifications or get in touch for a tailored quote.</p>
 
+    <div class="boat-grid">
 
+      <a href="boat1.html" class="boat-card">
+        <img src="images/vene2.png" alt="Nordic 740 boat" class="boat-card-img">
+        <div class="boat-card-body">
+          <h3>Nordic 740 Cabin</h3>
+          <p class="boat-card-price">&euro;89,500</p>
+        </div>
+      </a>
 
+      <a href="vene.html" class="boat-card">
+        <img src="images/vene.png" alt="The king boat of the sea" class="boat-card-img">
+        <div class="boat-card-body">
+          <h3>Nordic Swift boat 20012</h3>
+          <p class="boat-card-price">&euro;98,000</p>
+        </div>
+      </a>
+     
+      <a href="boat3.html" class="boat-card">
+        <img src="images/honda.png" alt="Nordic boat 900 Family" class="boat-card-img">
+        <div class="boat-card-body">
+          <h3>Nordic Boat 900 Family</h3>
+          <p class="boat-card-price">&euro;46,000</p>
+        </div>
+      </a>
+      
+       <a href="vene.html" class="boat-card">
+        <img src="images/seeking.png" alt="The king boat of the sea" class="boat-card-img">
+        <div class="boat-card-body">
+          <h3>Nordic sea King 22390</h3>
+          <p class="boat-card-price">&euro;98,000</p>
+        </div>
+      </a>
+    </div>
+  </section>
 
+  <section class="cta-section">
+    <h2>Ready to find your boat?</h2>
+    <p>Browse our fleet above or send us your questions directly.</p>
+    <a href="inquiry.html" class="btn-primary">Request for Quote</a>
+  </section>
+
+</main>
+
+<footer>
+  <div>
+    <h4>Get in Touch</h4>
+    <a href="mailto:info@smartboatsoy.fi">info@smartboatsoy.fi</a>
+    <a href="tel:+358123345678">+358 123 345 678</a>
+  </div>
+  <div>
+    <span>&copy; Smart Boats Oy. All rights reserved.</span>
+    <span>Business number: 22223323-4</span>
+  </div>
+</footer>
 
 </body>
-<footer>
-    <div>
-
-    <h4>Get in touch</h4>
-    <a href="mailto:info@smartboats.fi">info@smartboatsoy.fi</a>
-    <a href="tel:+358 123 345 678">+358 123 345 678</a>
-    </div>
-    <div>
-        <span>&copy; Smart Boats Oy. All rights reserved.</span>
-        <span>Business number: 22223323-4 </span>
-    </div>
-    
-
-</footer>
 </html>
