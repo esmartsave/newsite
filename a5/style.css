@@ -1,5 +1,12 @@
 
+*, *::before, *::after
+{
+    box-sizing: border-box;
+}
+
 body{
+    margin: 0;
+    overflow: hidden;
     background-color: rgb(214, 227, 188);
     font-family:'Courier New', Courier, monospace;
     background-image:url('images/meriphoto.jpeg');
@@ -7,14 +14,19 @@ body{
     background-attachment: fixed;
     background-size: cover;
     background-position: center;
+    padding-top: 0px;
+    padding-bottom: 50px;
 }
 
-body{
-   margin: 0;
-   height: 100vh;
-   height: 100dvh; font-family:'Courier New', Courier, monospace;
-   display: flex;
-   flex-direction: column;
+header
+{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    margin: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
 }
 
 #mainpg, #Codp, #Profpg, #SDLCpg, #cophotz, #Codipt, #Codilinks
@@ -25,10 +37,23 @@ body{
     width: 80%;
     display: block;
     margin-top: 20px;
-   margin-inline: auto;
-   font-size: x-large;
-  
+    margin-inline: auto;
+    font-size: x-large;
 }
+
+/* logo
+   #Codp, #Profpg, #SDLCpg, #cophotz, #Codipt, #Codilinks
+{
+    background-color: lavender;
+    border: 2px solid rgb(112, 136, 144);
+    border-radius: 10px 40px;
+    width: 80%;
+    display: block;
+    margin-top: 20px;
+    margin-inline: auto;
+    font-size: x-large;
+}*/
+
 .logo
 {
     display: flex;
@@ -38,7 +63,7 @@ body{
     gap: 15px;
     flex-shrink:0;
     border-radius: 50x;
-    border: 2px solid goldenrod ;
+    border: 2px solid goldenrod;
     width: 190px;
 }
 
@@ -57,10 +82,11 @@ body{
     font-weight: bold;
     /*overflow: auto;*/
     white-space: nowrap;
-    margin-top: 0px;
-    padding: 20px;
+    margin: 0px;
+    padding: 15px 20px;
     font-size: 25px;
-   
+    width: 100%;
+    box-sizing: border-box;
 }
 
 .mylist
@@ -71,6 +97,8 @@ body{
         justify-content: center;
         gap: 35px;
         width: 100%;
+        margin: 0;
+        padding: 0;
     }
 
 img
@@ -78,7 +106,6 @@ img
     display: block;
     width: 50%;
     margin: auto;
-   
 }
 
 .h1, h2
@@ -92,7 +119,6 @@ ol
 
 }
 a:hover
-
 {
   background-color: yellow;  
 }
@@ -106,7 +132,6 @@ a:hover
     display: flex;;
     background-color: antiquewhite;
     flex-direction: column;
-    
 }
 .pts
 {
@@ -135,15 +160,26 @@ a:hover
     font-size: 14px;
     text-align: center;
 }
-#form
+/*registration form */
+
+select
 {
-   background-color: rgb(225, 237, 154);
+    width: 100%;
+    box-sizing: border-box;
+    border-radius: 5px;
+    padding: 12px;
+    margin: 5px 0 22px 0;
+    font-size: 22px;
+
 }
+
 label
 {
     font-weight: bold;
     font-size: 24px;
+
 }
+
 .frm_container
 {
     padding: 15px;
@@ -151,7 +187,6 @@ label
     justify-content: center;
     /*border: 4px solid lightseagreen;*/
     border-radius: 9px;
-  
 }
 
 .form_detail
@@ -163,6 +198,7 @@ label
   padding: 20px;
   box-sizing: border-box;
 }
+
 input[type=text], 
 input[type=password], 
 input[type=email]
@@ -184,6 +220,44 @@ input:user-valid
 {
     border-color: green;
 }
+
+#reg_submit:hover
+{
+    opacity: 1;
+}
+
+.skill
+{
+  max-width: 420px;
+  margin: 40px auto;
+  /*border: 3px solid lightcyan; */
+  border-radius: 6px;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+.sign_in
+{
+    font-size: 24px;
+    font-weight: bold;
+    text-align: center;
+    margin-top: 15px;
+}
+
+
+
+#form
+{
+   background-color: rgb(225, 237, 154);
+   width: 30%;
+   margin: 40px auto;
+   border-radius: 15px;
+   display:block;
+   box-sizing: border-box;
+   padding: 0px;
+   font-weight: bold;
+}
+
 #reg_submit
 {
     background-color: aqua;
@@ -195,17 +269,28 @@ input:user-valid
     font-size: 22px;
     font-weight: bold;
 }
-#reg_submit:hover
-{
-    opacity: 1;
-}
 
 #footer
 {
-    /*align-items:center;*/
-    display: flex;
-    justify-content: center;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    box-sizing: border-box;
+    z-index: 1000;
     background-color: paleTurquoise;
-    margin-top: 10px;
-  font-size: 19px;
+    justify-content: center;
+    text-align: center;
+    font-weight: bold;
+    font-size: 30px;
+    display: flex;
+}
+
+@media (max-width: 600px)
+{
+    #form
+    {
+        width: 90%;
+    }
+
 }

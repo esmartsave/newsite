@@ -49,6 +49,14 @@ Modified:
             <!--<label for="password_repeat">Password:</label><br>
             <input type="password" name="password_repeat"  pattern="(?=.*\d)(?=.*[a-z])(?=.*[A-Z]).{8,}"id="password_repeat" placeholder="Repeat password" required><br><br> -->
             
+            <label for="Skill_required">Skill to learn:</label>
+            <select name="Skill_required" id="skill" required >
+                <!--<option value="" disabled selected hidden>Please choose</option>  -->
+                <option value="">Please choose</option> 
+                <option value="developer">Website Developer</option>
+                <option value="photocoder">Photography coding</option>
+                <option value="photography">Photography</option>
+        </select>
             <input type="checkbox" id="check_box" required> 
             <label for="check_box">Accept Terms of Use</label><br> <br>
             
@@ -56,7 +64,7 @@ Modified:
         </form>
     </div>
     <div class="sign_in">
-        <p>Already have an account <a href="sign_in.html">Sign in</a></p>
+        <p>You have an account? <a href="sign_in.html">Sign in</a></p>
     </div>
   </div>   
 
