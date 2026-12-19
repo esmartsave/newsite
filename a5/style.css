@@ -1,13 +1,7 @@
 
-*, *::before, *::after
-{
-    box-sizing: border-box;
-}
-html
-{
+html{
     overflow-x: hidden;
 }
-
 body{
     margin: 0;
     overflow: hidden;
@@ -40,23 +34,13 @@ header
     border-radius: 10px 40px;
     width: 80%;
     display: block;
-    margin-top: 20px;
+    margin-top: 20px auto;
     margin-inline: auto;
     font-size: x-large;
+    padding: 10px 20px;
+    line-height: 1.3;
+    
 }
-
-/* logo
-   #Codp, #Profpg, #SDLCpg, #cophotz, #Codipt, #Codilinks
-{
-    background-color: lavender;
-    border: 2px solid rgb(112, 136, 144);
-    border-radius: 10px 40px;
-    width: 80%;
-    display: block;
-    margin-top: 20px;
-    margin-inline: auto;
-    font-size: x-large;
-}*/
 
 .logo
 {
@@ -108,8 +92,10 @@ header
 img
 {
     display: block;
-    width: 50%;
+    width: 30%;
     margin: auto;
+    height: auto;
+    max-width: 500px;
 }
 
 .h1, h2
@@ -119,8 +105,12 @@ img
 
 ol
 {
-    padding-left: 10%;
-
+    padding-left: 5%;
+    margin: 4px 0;
+}
+ol li
+{
+    margin-top: 4px;
 }
 a:hover
 {
@@ -248,8 +238,6 @@ input:user-valid
     margin-top: 15px;
 }
 
-
-
 #form
 {
    background-color: rgb(225, 237, 154);
@@ -296,5 +284,15 @@ input:user-valid
     {
         width: 90%;
     }
+}
 
+@media (max-width: 900px)
+{
+    #SDLCpg, #Profpg
+    {
+        display: inline-block;
+        width: 45%;
+        vertical-align: top;
+        margin: 10px 2%;
+    }
 }
