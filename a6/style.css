@@ -28,7 +28,7 @@ header
     box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
     box-sizing: border-box;
     font-size: 35px;
-    padding: 20px 20px;
+    /*padding: 20px 20px;*/
 
 }
 
@@ -199,8 +199,8 @@ label
 
 .frm_container
 {
-    margin: 20px;
-    padding: 15px;
+    /*margin: 20px;
+    padding: 15px; */
     align-items: center;
     justify-content: center;
     /*border: 4px solid lightseagreen;*/
@@ -211,10 +211,10 @@ label
 .form_detail
 {
   max-width: auto;
-  margin: 40px auto;
+  margin: 0px auto;
   /*border: 3px solid lightcyan; */
   border-radius: 6px;
-  padding: 20px;
+  padding: 5px;
   box-sizing: border-box;
   
 }
@@ -267,7 +267,7 @@ input:user-valid
 #form
 {
    background-color: rgb(225, 237, 154);
-   width: 100%;
+   width: 60%;
    margin: 0 auto;
    max-width: 900px;
    min-width: 500px;
@@ -344,6 +344,22 @@ tbody tr:last-child td
     border-bottom: none;
 }
 
+.form-row
+{
+    display:flex;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin-bottom: 2px;
+}
+.form-group
+{
+    flex:1;
+    min-width: 180px;
+}
+.form-group input
+{
+    margin-bottom: 0;
+}
 #footer
 {
     position: fixed;
